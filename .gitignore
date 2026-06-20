@@ -37,6 +37,9 @@ Thumbs.db
 # Docker
 *.log
 
+# Local compose file
+/compose.yml
+
 # Frontend build output and dependencies
 frontend/dist/
 frontend/vue/node_modules/

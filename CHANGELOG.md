@@ -6,9 +6,18 @@ All notable changes to Hygie are documented here.
 
 ## [Unreleased]
 
+---
+
+## [4.6.1] — 2026-12-22
+
+Maintenance release: dependency security updates. No functional change.
+
 ### Security
 - `vue-i18n` 11.4 → 11.5.3 (HTML sanitizer bypasses GHSA-786j-gfwp-vhm5, GHSA-9qc3-h48f-7h96, GHSA-7356-3q55-jvxm).
 - CI: documented exception for CVE-2026-137940 (Pillow `ImageMath`, not used by Hygie, no fixed release yet).
+
+### Changed
+- CI: GitHub Actions updated to their current major versions.
 
 ---
 

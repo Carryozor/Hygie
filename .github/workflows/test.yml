@@ -64,7 +64,10 @@ jobs:
       - name: Security scan — dependencies (pip-audit)
         run: |
           pip install pip-audit
-          pip-audit -r requirements.txt
+          # CVE-2026-137940: crash in Pillow's ImageMath integer division. Hygie never
+          # uses ImageMath (backend/overlay.py only pastes a banner) and no fixed
+          # release exists yet. Drop this exception once Pillow > 13.0.0 is out.
+          pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
 
       - name: Security scan — code (bandit)
         run: |
